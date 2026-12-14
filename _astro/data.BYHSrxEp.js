@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./progress.mQeX3I5U.js";async function r(){let r=t(),i=r&&await r.isSignedIn()?await r.exportAccount():null;return{exportedAt:new Date().toISOString(),site:n().siteId,device:JSON.parse(e().exportAll()),account:i}}export{r as t};

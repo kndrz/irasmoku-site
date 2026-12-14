@@ -1,0 +1,1 @@
+import{s as e}from"./ui.BuKmxG2q.js";import{i as t,n}from"./progress.mQeX3I5U.js";var r=document.querySelector(`main[data-finished]`);r&&(n().markLessonFinished(e(r.dataset.finished,`data-finished`)),t());
