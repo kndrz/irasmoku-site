@@ -1,1 +1,0 @@
-import{c as e,n as t}from"./progress.mQeX3I5U.js";var n=document.querySelector(`[data-cover]`),r=n?.querySelector(`[data-go]`);if(n&&r){let i=t().get().lessons[n.dataset.cover],a=i&&!i.finishedAt?e(i,Number(n.dataset.steps)):null;a&&a>1&&(r.href=`${r.dataset.base}${a}/`,r.textContent=(r.dataset.continue??``).replace(`{n}`,String(a)))}
